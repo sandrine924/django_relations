@@ -1,0 +1,17 @@
+#Python & Django
+__pycashe__/
+*.py[cod]
+*$py.class
+*.sqlite3
+/media/
+/staticfiles/
+
+#Virtual enviromnment
+venv/
+.venv/
+env/
+ENV
+
+#Environment variables & editor files 
+.env
+.vscode/ 
